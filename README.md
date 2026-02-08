@@ -29,7 +29,8 @@
 - Matplotlib
 - SQL Server y PostgreSQL
 - Azure Data Studio
-- Azure Data Factory 
+- Azure Data Factory
+- Qlik Cloud Analytics
 
 ---
 
