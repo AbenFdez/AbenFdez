@@ -2,7 +2,7 @@
 
 📊 Apasionada del análisis de datos, en constante aprendizaje en el mundo de la Ciencia de Datos y Power Platform.
 
-🎓 Actualmente estudio el Grado en Ciencia de Datos en la UNIR y me estoy preparando para la certificación **PL-300: Power BI Data Analyst Associate**.
+🎓 Actualmente estudio el Grado en Ciencia de Datos en la UNIR y trabajo en NTT Data Europe & Latam como Data Engineer**.
 
 🌍 Participo activamente en la comunidad de **Power Platform Madrid** y disfruto aprendiendo en eventos tecnológicos relacionados con el análisis de datos y la automatización.
 
@@ -28,9 +28,9 @@
 - PySpark
 - Matplotlib
 - SQL Server y PostgreSQL
-- Azure Data Studio
-- Azure Data Factory
-- Qlik Cloud Analytics
+- MCP Power BI
+- Qlik Sense
+- Fabric
 
 ---
 
