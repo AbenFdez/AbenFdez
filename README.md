@@ -10,7 +10,7 @@
 
 📫 ¿Conectamos?
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Alejandra%20Ben%20Fernández-blue?logo=linkedin)](https://www.linkedin.com/in/alejandrabenfernnandez-data-analyst/)  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Alejandra%20Ben%20Fernández-blue?logo=linkedin)](https://www.linkedin.com/in/alejandrabenfernandez-data-engineer/)
 [![Email](https://img.shields.io/badge/Email-aben@kinault.com-blue?logo=gmail)](mailto:aben@kinault.com)
 
 ---
