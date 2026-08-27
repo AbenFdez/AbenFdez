@@ -11,7 +11,8 @@
 ---
 
 ## 🎙️ Ponencias
-
+- **W4TT 2026 · 11º Anfitrionas: Hablemos de tecnología** · Madrid, 6 de junio
+  *"MCP + Power BI: Enfoque práctico"*
 - **Women in Fabric 2026** · Barcelona, 3 de octubre 🗓️
   *"De la capa gold a la capa ontológica: Explotando Fabric IQ en el mundo de las renovables"* — junto a Lorena Méndez Otero.
 
