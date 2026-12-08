@@ -4,7 +4,7 @@
 
 🎓 **Microsoft Learn Student Ambassador**
 
-[![Microsoft Learn Student Ambassador](https://img.shields.io/badge/Microsoft%20Learn-Student%20Ambassador-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://learn.microsoft.com/es-es/users/TU_USUARIO_LEARN/?wt.mc_id=studentamb_XXXXXX)
+[![Microsoft Learn Student Ambassador](https://img.shields.io/badge/Microsoft%20Learn-Student%20Ambassador-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://learn.microsoft.com/training/student-hub?wt.mc_id=studentamb_637257)
 
 🎯 **Especializada en:**
 - **People Analytics**: datos de personas y RR. HH. convertidos en decisiones
@@ -57,13 +57,13 @@ Rutas gratuitas de Microsoft Learn sobre los temas de mis charlas:
 
 | Tema | Recurso en Microsoft Learn |
 | --- | --- |
-| 🧵 Microsoft Fabric | [Introducción a Microsoft Fabric](https://learn.microsoft.com/es-es/training/paths/get-started-fabric/?wt.mc_id=studentamb_XXXXXX) |
-| 📊 Power BI | [Introducción al análisis de datos de Microsoft](https://learn.microsoft.com/es-es/training/paths/get-started-power-bi/?wt.mc_id=studentamb_XXXXXX) |
-| 📈 Power BI | [Desarrollar informes dinámicos con Power BI](https://learn.microsoft.com/es-es/training/paths/develop-dynamic-reports-microsoft-power-bi/?wt.mc_id=studentamb_XXXXXX) |
-| ⚡ Real-Time Intelligence | [Implementar Real-Time Intelligence con Microsoft Fabric](https://learn.microsoft.com/es-es/training/paths/explore-real-time-analytics-microsoft-fabric/?wt.mc_id=studentamb_XXXXXX) |
-| 🔎 KQL | [Análisis de datos con Kusto Query Language](https://learn.microsoft.com/es-es/training/paths/kusto-query-language/?wt.mc_id=studentamb_XXXXXX) |
-| 🤖 Agentes de IA | [Implementar agentes de datos de Microsoft Fabric](https://learn.microsoft.com/es-es/training/modules/implement-fabric-data-agents/?wt.mc_id=studentamb_XXXXXX) |
-| 🎓 Estudiantes | [Microsoft Learn Student Hub](https://learn.microsoft.com/es-es/training/student-hub/?wt.mc_id=studentamb_XXXXXX) |
+| 🧵 Microsoft Fabric | [Introducción a Microsoft Fabric](https://learn.microsoft.com/training/paths/get-started-fabric?wt.mc_id=studentamb_637257) |
+| 📊 Power BI | [Introducción al análisis de datos de Microsoft](https://learn.microsoft.com/training/paths/get-started-power-bi?wt.mc_id=studentamb_637257) |
+| 📈 Power BI | [Desarrollar informes dinámicos con Power BI](https://learn.microsoft.com/training/paths/develop-dynamic-reports-microsoft-power-bi?wt.mc_id=studentamb_637257) |
+| ⚡ Real-Time Intelligence | [Implementar Real-Time Intelligence con Microsoft Fabric](https://learn.microsoft.com/training/paths/explore-real-time-analytics-microsoft-fabric?wt.mc_id=studentamb_637257) |
+| 🔎 KQL | [Análisis de datos con Kusto Query Language](https://learn.microsoft.com/training/paths/kusto-query-language?wt.mc_id=studentamb_637257) |
+| 🤖 Agentes de IA | [Implementar agentes de datos de Microsoft Fabric](https://learn.microsoft.com/training/modules/implement-fabric-data-agents?wt.mc_id=studentamb_637257) |
+| 🎓 Estudiantes | [Microsoft Learn Student Hub](https://learn.microsoft.com/training/student-hub?wt.mc_id=studentamb_637257) |
 
 ---
 
@@ -109,7 +109,6 @@ Rutas gratuitas de Microsoft Learn sobre los temas de mis charlas:
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Alejandra%20Ben%20Fernández-blue?logo=linkedin)](https://www.linkedin.com/in/alejandrabenfernandez-data-engineer/)
 [![Email](https://img.shields.io/badge/Email-aben%40kinault.com-D14836?logo=gmail&logoColor=white)](mailto:aben@kinault.com)
-[![Microsoft Learn](https://img.shields.io/badge/Microsoft%20Learn-Mi%20perfil-0078D4?logo=microsoft&logoColor=white)](https://learn.microsoft.com/es-es/users/TU_USUARIO_LEARN/?wt.mc_id=studentamb_XXXXXX)
 
 ✨ *Gracias por visitar mi perfil. ¡Bienvenida/o a mi viaje en el mundo de los datos!*
 
